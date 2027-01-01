@@ -1,0 +1,12 @@
+name = "sabi-html-publisher"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[r2_buckets]]
+binding = "SITES"
+bucket_name = "sabi-html-publisher-sites"
